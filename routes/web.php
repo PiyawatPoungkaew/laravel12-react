@@ -61,9 +61,9 @@ Route::get('/list-manager', function () {
 Route::get('/infinite-scroll', function () {
     return Inertia::render('InfiniteScrollExample');
 })->name('infinite-scroll');
-Route::get('/game', function () {
-    return inertia('RockPaperScissors');
-});
+Route::get('/quiz3', function () {
+    return inertia('Quiz3');
+})->name('quiz3');
 
 // routes/web.php
 // use App\Models\Product;
