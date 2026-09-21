@@ -86,3 +86,6 @@ Route::get('/weights', [WeightController::class, 'index']);
 Route::post('/weights', [WeightController::class, 'store']);
 Route::put('/weights/{weight}', [WeightController::class, 'update']);
 Route::delete('/weights/{weight}', [WeightController::class, 'destroy']);
+Route::get('/projects', function () {
+    return Inertia::render('ProjectList');
+})->name('projects');
